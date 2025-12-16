@@ -1,0 +1,64 @@
+version: "3.0"
+nlu:
+- intent: greet
+  examples: |
+    - hi
+    - hello
+    - hey
+    - good morning
+    - good evening
+
+- intent: goodbye
+  examples: |
+    - bye
+    - goodbye
+    - see you
+    - talk later
+
+- intent: ask_product_info
+  examples: |
+    - tell me about the [SuperPhone X](product)
+    - what are the specs of [CoolHeadphones](product)
+    - does [SuperPhone X](product) support wireless charging?
+
+- intent: report_issue
+  examples: |
+    - my order [12345](order_id) arrived damaged
+    - the screen is broken
+    - I received a defective item
+
+- intent: ask_refund
+  examples: |
+    - I want a refund
+    - how do I return my purchase?
+    - can I get my money back?
+
+- intent: ask_shipping
+  examples: |
+    - where is my order
+    - track my shipment
+    - when will my [order](order_id) arrive?
+
+- intent: faq_hours
+  examples: |
+    - what are your working hours
+    - when are you open?
+
+- intent: thanks
+  examples: |
+    - thanks
+    - thank you
+
+- intent: out_of_scope
+  examples: |
+    - tell me a joke
+    - what's the meaning of life?
+
+- intent: ask_order_status
+  examples: |
+    - I want to check my order
+    - What's the status of my order?
+    - Where is my order?
+    - Track my order
+    - Can you check my order status?
+    - order status please

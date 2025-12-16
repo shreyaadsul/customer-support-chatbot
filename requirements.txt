@@ -1,0 +1,6 @@
+rasa==3.7.0
+rasa-sdk==3.7.0
+openai
+requests
+streamlit
+python-dotenv

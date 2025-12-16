@@ -1,0 +1,6 @@
+version: "3.0"
+rules:
+- rule: Handle fallback with OpenAI
+  steps:
+  - intent: out_of_scope
+  - action: action_handle_out_of_scope

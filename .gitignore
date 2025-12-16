@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+venv/
+.env
+.DS_Store
+
+# Rasa
+models/
+__pycache__/
+
+# Rasa temporary files
+.rasa/cache/
+.rasa/tmp/
+.rasa/models/

@@ -1,0 +1,76 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - affirm
+  - deny
+  - ask_product_info
+  - ask_order_status
+  - refund_request
+  - ask_refund
+  - report_issue
+  - faq_hours
+  - ask_shipping
+  - thanks
+
+entities:
+  - product_name
+  - order_id
+  - issue_type
+
+slots:
+  order_id:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_text
+
+  product_name:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_text
+
+responses:
+
+  utter_greet:
+    - text: "Hello! How can I assist you today?"
+
+  utter_goodbye:
+    - text: "Thank you for contacting us! Have a great day 😊"
+
+  utter_product_info:
+  - text: "Sure! Which product do you want to know about?"
+  - text: "Please provide the product information."
+
+  utter_ask_order_id:
+    - text: "Please provide your order ID to check the order status."
+
+  utter_refund_process:
+    - text: "To process your refund, please share your order ID and reason for return."
+
+  utter_report_issue:
+    - text: "Please describe the issue you’re facing."
+
+  utter_faq_hours:
+    - text: "Our customer support works from 9 AM to 9 PM, Monday to Saturday."
+
+  utter_ask_shipping:
+    - text: "Shipping typically takes 3–5 business days. Would you like to track your order?"
+
+  utter_thanks:
+    - text: "You're welcome! Let me know if you need more help 😊"
+
+  utter_refund_policy:
+    - text: "Our refund policy is 30 days from the date of purchase. Would you like more details?"
+
+
+ 
+actions:
+  - action_handle_out_of_scope
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true
+

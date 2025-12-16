@@ -1,0 +1,25 @@
+version: "3.0"
+stories:
+- story: happy path - product info
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: ask_product_info
+  - action: utter_product_info
+
+- story: refund flow
+  steps:
+  - intent: ask_refund
+  - action: utter_refund_policy
+  - intent: report_issue
+  - action: utter_ask_order_id
+
+- story: report damaged
+  steps:
+  - intent: report_issue
+  - action: utter_ask_order_id
+
+- story: order status path
+  steps:
+    - intent: ask_order_status
+    - action: utter_ask_order_id
